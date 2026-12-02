@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chethan M — Senior iOS &amp; Applied AI/ML Portfolio</title>
+  <meta name="description" content="Personal portfolio of Chethan M (Chethan Machaghatta) — Senior iOS Application Developer &amp; Applied AI/ML Researcher. Projects, publications, coding drills, and IndeHub Hackathon 2025 showcase." />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182032;
+      --text: #f3f6fb;
+      --muted: #9aa7bd;
+      --accent: #38bdf8;
+      --accent-2: #a78bfa;
+      --border: rgba(255, 255, 255, 0.1);
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    header.hero {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(167, 139, 250, 0.12));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    header.hero h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+      margin-bottom: 0.4rem;
+    }
+    header.hero p.subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.2rem;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .links a {
+      color: var(--text);
+      text-decoration: none;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+    }
+    section.card h2 {
+      font-size: 1.35rem;
+      margin-bottom: 0.4rem;
+    }
+    section.card p.desc {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+    .panel {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+    }
+    .panel h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+    .panel p.note {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-bottom: 0.85rem;
+    }
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #05070c;
+      border: 1px solid var(--border);
+      margin-bottom: 0.75rem;
+    }
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .cert-viewer {
+      width: 100%;
+      height: 300px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #05070c;
+      margin-bottom: 0.75rem;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+    button.tab-btn, a.action-link {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.4rem 0.75rem;
+      border-radius: 7px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    button.tab-btn.active {
+      background: var(--accent);
+      color: #061018;
+      font-weight: 600;
+    }
+    code.inline {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 0.15rem 0.4rem;
+      border-radius: 5px;
+      font-size: 0.85em;
+      color: #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>Chethan M (Chethan Machaghatta)</h1>
+      <p class="subtitle">Senior iOS Application Developer &amp; Full-Stack Engineer · Applied AI/ML &amp; Mobile Intelligence</p>
+      <div class="links">
+        <a href="https://github.com/ChethuCodes" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/chethanm92" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://stackoverflow.com/users/5036284/chethan-m" target="_blank" rel="noopener">Stack Overflow</a>
+        <a href="#indehub-showcase">IndeHub Hackathon Showcase</a>
+      </div>
+    </header>
+
+    <section id="indehub-showcase" class="card">
+      <h2>IndeHub Hackathon 2025 (Build with WWDC25) — Cadence AI Semifinalist Showcase</h2>
+      <p class="desc">
+        Selected as a semifinalist for <strong>Cadence AI</strong> (GenAI-Powered iOS Planning Agent built with Swift, MVVM, OpenAI GPT models, and Google Gemini).
+      </p>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Presentation &amp; Demo Videos (YouTube Unlisted)</h3>
+          <p class="note">
+            Replace <code class="inline">YOUR_UNLISTED_VIDEO_ID_1</code> and <code class="inline">YOUR_UNLISTED_VIDEO_ID_2</code> with your Unlisted YouTube video IDs.
+          </p>
+          <div class="video-frame">
+            <iframe
+              id="ytPlayer"
+              src="https://www.youtube-nocookie.com/embed/YOUR_UNLISTED_VIDEO_ID_1?rel=0&iv_load_policy=3"
+              title="Cadence AI Presentation — IndeHub Hackathon 2025"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="tab-btn active" onclick="switchVideo('YOUR_UNLISTED_VIDEO_ID_1', this)">Clip 1: Presentation</button>
+            <button type="button" class="tab-btn" onclick="switchVideo('YOUR_UNLISTED_VIDEO_ID_2', this)">Clip 2: App Walkthrough</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Semifinalist Certificate</h3>
+          <p class="note">
+            Upload your certificate from Google Drive to <code class="inline">assets/indehub_semifinalist_certificate_cadence_ai.pdf</code> in your <code class="inline">ChethuCodes.github.io</code> repository.
+          </p>
+          <iframe
+            class="cert-viewer"
+            src="assets/indehub_semifinalist_certificate_cadence_ai.pdf"
+            title="IndeHub Hackathon 2025 Semifinalist Certificate — Chethan M"></iframe>
+          <div class="btn-row">
+            <a class="action-link" href="assets/indehub_semifinalist_certificate_cadence_ai.pdf" target="_blank" rel="noopener">Open Full Certificate</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function switchVideo(videoId, btn) {
+      const iframe = document.getElementById('ytPlayer');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?rel=0&iv_load_policy=3`;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
